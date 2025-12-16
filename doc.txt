@@ -1,0 +1,14 @@
+luxury-hotel/
+│── index.html
+│── style.css
+│── script.js
+│── images/
+│     ├── hero.jpg
+│     ├── room1.jpg
+│     ├── room2.jpg
+│     ├── room3.jpg
+│     ├── gallery1.jpg
+│     ├── gallery2.jpg
+│     ├── gallery3.jpg
+│     ├── gallery4.jpg
+

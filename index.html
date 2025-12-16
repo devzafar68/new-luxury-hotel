@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Luxury Hotel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">LuxuryHotel</div>
+
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-btn">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO / HEADER -->
+  <header class="hero-section" id="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Experience Timeless Luxury</h1>
+        <p>Where Comfort Meets Elegance</p>
+        <a href="#booking" class="btn-primary">Book Your Stay</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about-section fade-up" id="about">
+    <div class="container">
+      <h2>About Our Hotel</h2>
+      <p>
+        Welcome to our luxury hotel, where refined elegance, world-class service,
+        and unforgettable experiences come together.
+      </p>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="rooms-section fade-up" id="rooms">
+    <div class="container">
+      <h2>Rooms & Suites</h2>
+
+      <div class="rooms-grid">
+        <div class="room-card">
+          <img src="images/room1.jpg" alt="Deluxe Room">
+          <h3>Deluxe Room</h3>
+          <p>Starting from $250 / Night</p>
+        </div>
+
+        <div class="room-card">
+          <img src="images/room2.jpg" alt="Executive Suite">
+          <h3>Executive Suite</h3>
+          <p>Starting from $420 / Night</p>
+        </div>
+
+        <div class="room-card">
+          <img src="images/room3.jpg" alt="Presidential Suite">
+          <h3>Presidential Suite</h3>
+          <p>Starting from $680 / Night</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section fade-up" id="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+
+      <div class="gallery-grid">
+        <img src="images/gallery1.jpg" alt="">
+        <img src="images/gallery2.jpg" alt="">
+        <img src="images/gallery3.jpg" alt="">
+        <img src="images/gallery4.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking-section fade-up" id="booking">
+    <div class="container">
+
+      <h2>Reserve Your Stay</h2>
+
+      <div class="booking-box">
+        <form class="booking-form-ui">
+
+          <div class="field">
+            <label>Check In</label>
+            <input type="date" id="checkin" required>
+          </div>
+
+          <div class="field">
+            <label>Check Out</label>
+            <input type="date" id="checkout" required>
+          </div>
+
+          <div class="field">
+            <label>Guests</label>
+            <div class="guest-counter">
+              <button type="button" class="minus">−</button>
+              <span id="guest-count">1</span>
+              <button type="button" class="plus">+</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Room Type</label>
+            <select>
+              <option>Deluxe Room</option>
+              <option>Executive Suite</option>
+              <option>Presidential Suite</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <button type="submit" class="btn-primary">Check Availability</button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section fade-up" id="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Feel free to reach out for bookings or inquiries.</p>
+      <p>Email: info@luxuryhotel.com</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Luxury Hotel. All Rights Reserved.</p>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
